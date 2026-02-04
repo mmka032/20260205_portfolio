@@ -17,7 +17,7 @@ const libre = Libre_Baskerville({
 });
 
 export const metadata: Metadata = {
-  title: "Portfolio",
+  title: "Mishima Momoka",
   description: "MM Portfolio Site",
 };
 
