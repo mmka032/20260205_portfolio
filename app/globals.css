@@ -1,26 +1,394 @@
 @import "tailwindcss";
 
+/* =====================================================
+   GLOBAL DESIGN SYSTEM (PC)
+   ===================================================== */
+
+/* ------------ COLOR ------------ */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Base */
+  --color-primary: #7FA1B3;
+  --color-sub: #799EB4;
+  --color-bg: #F8F9FB;
+  --color-line: #C9CED1;
+
+  /* Text */
+  --color-text: #2b3335;
+  --color-text-white: #F2F4F5;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* ------------ FONT ------------ */
+:root {
+  /* Family */
+  --font-serif-ja: "Shippori Mincho B1", serif;
+  --font-serif-en: "Libre Baskerville", serif;
+
+  /* Weight */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-bold: 600;
+
+  /* Letter Spacing */
+  --tracking-lg: 5px;
+  --tracking-md: 3px;
+  --tracking-sm: 2px;
+  --tracking-tiny: 1px;
+
+  /* Size */
+  /* - title - */
+  --fs-heading-title: 60px;
+  --fs-heading-title-sub: 28px;
+  --fs-heading-skills: 26px;
+  --fs-heading-policy: 20px;
+  
+  /* - body - */
+  --fs-body-big: 22px;
+  --fs-body-lg: 18px;
+  --fs-body-base: 16px;
+  --fs-body-sm: 14px;
+  --fs-body-tiny: 12px;
+
+  /* - other - */
+  --fs-hero: 70px;
+  --fs-hero-sub: 18px;
+  --fs-logo: 32px;
+  --fs-name: 32px;
+  --fs-header-menu-item: 20px;
+  --fs-text-slide: 18px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ------------ SPACING ------------ */
+:root {
+  /* Layout */
+  --container-padding-x: 150px;
+
+  /* Section */
+  --section-padding: 120px;
+  --section-gap: 100px;
+}
+
+/* ------------ SIZE ------------ */
+:root {
+  --card-icon-size: 32px;
+}
+
+/* =====================================================
+   TYPOGRAPHY
+   ===================================================== */
+  
+/* Heading */
+/* - XL - */
+.title {
+  font-family: var(--font-serif-en);
+  font-size: var(--fs-heading-title);
+  font-weight: var(--fw-regular);
+  letter-spacing: var(--tracking-lg);
+}
+
+/* - L - */
+.heading-sub {
+  font-size: var(--fs-heading-title-sub);
+}
+
+.project-title {
+  font-family: var(--font-serif-ja);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--tracking-sm);
+}
+
+.accordion-title {
+  font-family: var(--font-serif-en);
+  font-weight: var(--fw-regular);
+  letter-spacing: var(--tracking-md);
+}
+
+.accordion-number {
+  font-family: var(--font-serif-en);
+  font-weight: var(--fw-regular);
+  letter-spacing: var(--tracking-tiny);
+}
+
+/* - M - */
+.skills-title {
+  font-family: var(--font-serif-en);
+  font-size: var(--fs-heading-skills);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--tracking-md);
+}
+
+/* - S - */
+.design-policy-title {
+  font-family: var(--font-serif-ja);
+  font-size: var(--fs-heading-policy);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--tracking-lg);
+}
+
+/* Body */
+/* -big- */
+.tel-email {
+  font-family: var(--font-serif-en);
+  font-size: var(--fs-body-big);
+  font-weight: var(--fw-regular);
+  letter-spacing: var(--tracking-lg);
+}
+
+/* -lg- */
+.text-lg {
+  font-family: var(--font-serif-ja);
+  font-size: var(--fs-body-lg);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--tracking-lg);
+}
+
+.text-lg-leading-loose {
+  line-height: 2.2;
+}
+
+/* -base- */
+.text {
+  font-family: var(--font-serif-ja);
+  font-size: var(--fs-body-base);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--tracking-md);
+  line-height: 2;
+}
+
+/* -sm- */
+.text-sm {
+  font-size: var(--fs-body-sm);
+  font-weight: var(--fw-medium);
+}
+
+.questions {
+  font-family: var(--font-serif-ja);
+  letter-spacing: var(--tracking-lg);
+}
+
+.skills-name {
+  font-family: var(--font-serif-en);
+  letter-spacing: var(--tracking-md);
+}
+
+/* -tiny- */
+.text-tiny {
+  font-family: var(--font-serif-en);
+  font-size: var(--fs-body-tiny);
+  font-weight: var(--fw-regular);
+  letter-spacing: var(--tracking-sm);
+}
+
+/* Other */
+.header-menu-item {
+  font-family: var(--font-serif-en);
+  font-size: var(--fs-header-menu-item);
+  font-weight: var(--fw-regular);
+  letter-spacing: var(--tracking-tiny);
+}
+
+.logo {
+  font-family: var(--font-serif-en);
+  font-size: var(--fs-logo);
+  font-weight: var(--fw-regular);
+  letter-spacing: var(--tracking-md);
+  line-height: 1.8;
+}
+
+.name {
+  font-family: var(--font-serif-ja);
+  font-size: var(--fs-name);
+  font-weight: var(--fw-regular);
+  letter-spacing: var(--tracking-lg);
+}
+
+.hero {
+  font-family: var(--font-serif-ja);
+  font-size: var(--fs-hero);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--tracking-lg);
+  line-height: 1.8;
+}
+
+.hero-sub {
+  font-family: var(--font-serif-ja);
+  font-size: var(--fs-hero-sub);
+  font-weight: var(--fw-regular);
+  letter-spacing: var(--tracking-lg);
+  line-height: 2.2;
+}
+
+.text-slide {
+  font-family: var(--font-serif-ja);
+  font-size: var(--fs-text-slide);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--tracking-lg);
+}
+
+.button-text {
+  font-family: var(--font-serif-en);
+  font-size: var(--fs-body-sm);
+  font-weight: var(--fw-regular);
+  letter-spacing: var(--tracking-sm);
+}
+
+/* Text Color */
+.text-primary {
+  color: var(--color-primary);
+}
+
+.text-sub {
+  color: var(--color-sub);
+}
+/* =====================================================
+   LAYOUT
+   ===================================================== */
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  margin: 0;
+  padding: 0;
 }
+
+/* Spacing */
+/* - layout - */
+.container {
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: var(--container-padding-x);
+}
+
+/* - section - */
+.section {
+  padding-block: var(--section-padding);
+}
+
+.section--sub {
+  background-color: var(--color-sub);
+  color: var(--color-text-white);
+}
+
+.section-gap {
+  gap: var(--section-gap);
+}
+
+/* - content - */
+.content {
+  max-width: 1070px;
+  margin-inline: auto;
+}
+
+.acodion-inner {
+  max-width: 990px;
+  margin-inline: auto;
+}
+
+/* Image Size */
+.project-image {
+  width: 550px;
+  aspect-ratio: 550 / 380;
+}
+
+
+.about-image {
+  width: 450px;
+  aspect-ratio: 450 / 500;
+}
+
+/* Icon Size */
+.accordion-icon {
+  width: var(--card-icon-size);
+  height: var(--card-icon-size);
+}
+
+
+/* =====================================================
+   ANIMATION
+   ===================================================== */
+
+@keyframes text-loop {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-text-loop {
+  animation: text-loop 30s linear infinite;
+}
+
+/* =====================================================
+   GLOBAL DESIGN SYSTEM (SP)
+   ===================================================== */
+
+@media (max-width: 1200px) {
+    :root {
+      /* Letter Spacing */
+      --tracking-lg: 2px;
+      --tracking-md: 1.5px;
+      --tracking-sm: 1px;
+      --tracking-tiny: 0.5px;
+
+      /* ------------ FONT SIZE (SP) ------------ */
+      --fs-heading-title: 32px;
+      --fs-heading-title-sub: 22px;
+      --fs-heading-skills: 20px;
+      --fs-heading-policy: 18px;
+
+      --fs-body-big: 18px;
+      --fs-body-lg: 16px;
+      --fs-body-base: 14px;
+      --fs-body-sm: 12px;
+      --fs-body-tiny: 10px;
+
+      --fs-hero: 32px;
+      --fs-hero-sub: 16px;
+      --fs-logo: 18px;
+      --fs-name: 28px;
+      --fs-text-slide: 12px;
+
+      /* ------------ SPACING (SP) ------------ */
+      --container-padding-x: 24px;
+
+      --section-padding: 64px;
+      --section-gap: 48px;
+
+      /* ------------ SIZE (SP) ------------ */
+      --card-icon-size: 24px;
+    }
+
+    /* ------------ SPACING ------------ */
+    :root {
+      /* Layout */
+      --container-padding-x: 24px;
+
+      /* Section */
+      --section-padding: 64px;
+      --section-gap: 48px;
+  }
+
+  .project-image {
+    width: 300px;
+    aspect-ratio: 300 / 207;
+  }
+
+  .about-image {
+    width: 300px;
+    aspect-ratio: 300 / 333;
+  }
+
+}
+
+/* =====================================================
+   TYPOGRAPHY (SP) hero / hero-sub font-size adjustment
+   ===================================================== */
+/* @media (max-width: 800px) {
+  :root {
+    
+  }
+} */
