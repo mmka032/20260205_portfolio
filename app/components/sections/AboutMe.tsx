@@ -17,20 +17,19 @@ export default function AboutMe() {
             <div className="container">
                 <div className="flex flex-col section-gap">
                     <h1 className="title">About Me</h1>
-                    <div className="contact">
-                        <div className="flex flex-col items-center ">
-
+                    <div className="content">
+                        <div className="flex flex-col">
                             {/* image + text */}
                             <div className="
                                 flex flex-col 
-                                gap-5 md:gap-10 lg:gap-30
-                                lg:flex-row lg:items-center lg:justify-between
+                                gap-5 md:gap-15
+                                sm:flex-row sm:items-center sm:justify-between
                             ">
                                 {/* image */}
                                 <img src="/about-me-image.png" alt="About Me" className="about-image"/>
 
                                 {/* text */}
-                                <div className="max-w-75 lg:max-w-125">
+                                <div className="max-w-75 lg:max-w-130">
                                     <h2 className="name heading-sub mb-0.5 lg:mb-1">
                                         みしま ももか
                                     </h2>
@@ -46,8 +45,8 @@ export default function AboutMe() {
                                     </p>
 
                                     <p className="text mt-4 lg:mt-5.5">
-                                        また、起業経験を通して講師の方とポスター制作にも携わり、
-                                        想いを形にするデザインの大切さを実感しました。
+                                        また、起業経験を通して講師の方とポスター制作にも<br className="hidden lg:block" />
+                                        携わり、想いを形にするデザインの大切さを実感しました。
                                     </p>
                                 </div>
                             </div>

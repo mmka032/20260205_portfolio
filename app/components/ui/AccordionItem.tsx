@@ -16,7 +16,7 @@ export const AccordionItem = ({
     children,
 }: Props) => {
     return (
-        <div className="mx-auto max-w-285">
+        <div className="mx-auto lg:max-w-285">
             {/* Header */}
             <button
                 onClick={onClick}
@@ -70,7 +70,7 @@ export const AccordionItem = ({
                 ${isOpen ? "max-h-500 opacity-100" : "max-h-0 opacity-0"}
                 `}
             >
-                <div className="mx-auto max-w-230">
+                <div className="mx-auto lg:max-w-230">
                 {children}
                 </div>
             </div>

@@ -4,7 +4,8 @@ export default function Hero() {
             <div className="container">
                 <div className="content">
                     <div className="
-                    flex flex-col gap-8
+                    flex flex-col
+                    gap-8 
                     py-30 lg:py-45
                     sm:flex-row sm:justify-between sm:items-baseline-last
                     ">
@@ -17,7 +18,7 @@ export default function Hero() {
                         <p
                             className="
                             hero-sub text-primary
-                            sm:pl-15
+                            sm:pl-6 md:pl-8 lg:pl-15
                             sm:border-l border-solid border-(--color-line)
                             "
                         >

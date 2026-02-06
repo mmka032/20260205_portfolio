@@ -49,7 +49,7 @@
   --fs-body-tiny: 12px;
 
   /* - other - */
-  --fs-hero: 70px;
+  --fs-hero: 65px;
   --fs-hero-sub: 18px;
   --fs-logo: 32px;
   --fs-name: 32px;
@@ -65,6 +65,9 @@
   /* Section */
   --section-padding: 120px;
   --section-gap: 100px;
+
+  /* Content */
+  --content-max-width: 1070px;
 }
 
 /* ------------ SIZE ------------ */
@@ -277,7 +280,7 @@ body {
 
 /* - content - */
 .content {
-  max-width: 1070px;
+  max-width: var(--content-max-width);
   margin-inline: auto;
 }
 
@@ -304,6 +307,17 @@ body {
   height: var(--card-icon-size);
 }
 
+/* imgage */
+.project-image {
+  width: 550px;
+  aspect-ratio: 550 / 380;
+}
+
+.about-image {
+  width: 450px;
+  aspect-ratio: 450 / 500;
+}
+
 
 /* =====================================================
    ANIMATION
@@ -323,53 +337,111 @@ body {
 }
 
 /* =====================================================
-   GLOBAL DESIGN SYSTEM (SP)
+   GLOBAL DESIGN SYSTEM (TABLE)
    ===================================================== */
 
-@media (max-width: 1200px) {
+@media (max-width: 1200px) and (min-width: 769px) {
     :root {
       /* Letter Spacing */
-      --tracking-lg: 2px;
-      --tracking-md: 1.5px;
-      --tracking-sm: 1px;
-      --tracking-tiny: 0.5px;
+      --tracking-lg: 3px;
+      --tracking-md: 2px;
+      --tracking-sm: 1.5px;
+      --tracking-tiny: 1px;
 
       /* ------------ FONT SIZE (SP) ------------ */
-      --fs-heading-title: 32px;
-      --fs-heading-title-sub: 22px;
-      --fs-heading-skills: 20px;
+      --fs-heading-title: 48px;
+      --fs-heading-title-sub: 26px;
+      --fs-heading-skills: 22px;
       --fs-heading-policy: 18px;
 
-      --fs-body-big: 18px;
-      --fs-body-lg: 16px;
-      --fs-body-base: 14px;
-      --fs-body-sm: 12px;
-      --fs-body-tiny: 10px;
+      --fs-body-big: 20px;
+      --fs-body-lg: 17px;
+      --fs-body-base: 15px;
+      --fs-body-sm: 13px;
+      --fs-body-tiny: 11px;
 
-      --fs-hero: 32px;
-      --fs-hero-sub: 16px;
-      --fs-logo: 18px;
-      --fs-name: 28px;
-      --fs-text-slide: 12px;
-
-      /* ------------ SPACING (SP) ------------ */
-      --container-padding-x: 24px;
-
-      --section-padding: 64px;
-      --section-gap: 48px;
+      --fs-hero: 48px;
+      --fs-hero-sub: 18px;
+      --fs-logo: 24px;
+      --fs-name: 30px;
+      --fs-text-slide: 14px;
 
       /* ------------ SIZE (SP) ------------ */
-      --card-icon-size: 24px;
+      --card-icon-size: 28px;
     }
 
     /* ------------ SPACING ------------ */
     :root {
       /* Layout */
-      --container-padding-x: 24px;
+      --container-padding-x: 64px;
 
       /* Section */
-      --section-padding: 64px;
-      --section-gap: 48px;
+      --section-padding: 84px;
+      --section-gap: 68px;
+
+      /* Content */
+      --content-max-width: 800px;
+  }
+
+  .project-image {
+    width: 360px;
+    aspect-ratio: 360 / 260;
+  }
+
+  .about-image {
+    width: 360px;
+    aspect-ratio: 360 / 400;
+  }
+
+}
+
+/* =====================================================
+   TYPOGRAPHY (SP) 
+   ===================================================== */
+@media (max-width: 768px) {
+  :root {
+    /* ===============================
+       Letter Spacing（SP用）
+       =============================== */
+    --tracking-lg: 2px;
+    --tracking-md: 1.5px;
+    --tracking-sm: 1px;
+    --tracking-tiny: 0.5px;
+
+    /* ===============================
+       Font Size（SP）
+       =============================== */
+    --fs-heading-title: 32px;
+    --fs-heading-title-sub: 22px;
+    --fs-heading-skills: 20px;
+    --fs-heading-policy: 18px;
+
+    --fs-body-big: 18px;
+    --fs-body-lg: 16px;
+    --fs-body-base: 14px;
+    --fs-body-sm: 12px;
+    --fs-body-tiny: 10px;
+
+    --fs-hero: 34px;
+    --fs-hero-sub: 14px;
+    --fs-logo: 18px;
+    --fs-name: 28px;
+    --fs-text-slide: 12px;
+
+    /* ===============================
+       Spacing（完全SP）
+       =============================== */
+    --container-padding-x: 24px;
+
+    --section-padding: 64px;
+    --section-gap: 48px;
+
+    --content-max-width: 620px;
+
+    /* ===============================
+       Size
+       =============================== */
+    --card-icon-size: 24px;
   }
 
   .project-image {
@@ -381,14 +453,4 @@ body {
     width: 300px;
     aspect-ratio: 300 / 333;
   }
-
 }
-
-/* =====================================================
-   TYPOGRAPHY (SP) hero / hero-sub font-size adjustment
-   ===================================================== */
-/* @media (max-width: 800px) {
-  :root {
-    
-  }
-} */
