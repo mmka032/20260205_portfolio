@@ -11,7 +11,7 @@ export default function Hero() {
                     ">
                         {/* Hero */}
                         <h1 className="hero">
-                            日常の中の言葉が、<br />
+                            日常の言葉が、<br />
                             UIになる。
                         </h1>
 
@@ -32,15 +32,15 @@ export default function Hero() {
             <div className="overflow-hidden">
                 <div className="flex whitespace-nowrap gap-2 lg:gap-4 text-slide animate-text-loop">
                     <span>小さな気づきが、UIになる。</span>
-                    <span>誰かの「声・想い」を、カタチに。</span>
+                    <span>誰かの「想い」を、カタチに。</span>
                     <span>人とのやりとりから生まれるデザイン。</span>
-                    <span>日常の中の小さな気づきや会話を、デザインへ。</span>
+                    <span>日常の中の小さな会話を、デザインへ。</span>
 
                     {/* ループ用に同じものをもう一回 */}
                     <span>小さな気づきが、UIになる。</span>
-                    <span>誰かの「声・想い」を、カタチに。</span>
+                    <span>誰かの「想い」を、カタチに。</span>
                     <span>人とのやりとりから生まれるデザイン。</span>
-                    <span>日常の中の小さな気づきや会話を、デザインへ。</span>
+                    <span>日常の中の小さな会話を、デザインへ。</span>
                 </div>
             </div>
         </div>
