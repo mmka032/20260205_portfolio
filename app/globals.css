@@ -36,7 +36,7 @@
 
   /* Size */
   /* - title - */
-  --fs-heading-title: 60px;
+  --fs-heading-title: 75px;
   --fs-heading-title-sub: 28px;
   --fs-heading-skills: 26px;
   --fs-heading-policy: 20px;
@@ -360,7 +360,7 @@ body {
       --fs-body-sm: 13px;
       --fs-body-tiny: 11px;
 
-      --fs-hero: 48px;
+      --fs-hero: 50px;
       --fs-hero-sub: 18px;
       --fs-logo: 24px;
       --fs-name: 30px;
@@ -422,7 +422,7 @@ body {
     --fs-body-sm: 12px;
     --fs-body-tiny: 10px;
 
-    --fs-hero: 34px;
+    --fs-hero: 36px;
     --fs-hero-sub: 14px;
     --fs-logo: 18px;
     --fs-name: 28px;
